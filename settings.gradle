@@ -1,0 +1,2 @@
+rootProject.name = "StudentData"
+include ':app'
